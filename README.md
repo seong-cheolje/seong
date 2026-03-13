@@ -1,1 +1,28 @@
-# seong
+## Hi there 👋
+
+<!--
+**scj0325/scj0325** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+-->
+
+asdgasdgasdgada
+ddddd
+ddd
+dddd
+나나나나ㅏㄴ
+asdgasg
+asdgasdg
+sdagasg
+asdgasg
+ASDGASDDG
+ㄹㄴㅇ론오
